@@ -1,16 +1,26 @@
-# React + Vite
+# Books API Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React app for working with the Books API: list, details, add/edit/delete, search, pagination. Responsive (MUI).
 
-Currently, two official plugins are available:
+## Features
+- Book list (table/cards, search by title/author).
+- Book details + back/edit buttons.
+- Add form (with author selection/creation).
+- Loading, errors, snackbar.
+- Responsive (mobile/desktop).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech stack
+- React + Vite, MUI, React Router.
+- Axios for API.
 
-## React Compiler
+## Quick Start
+- Install: `npm install`
+- Run: `npm run dev` (port 5173)
+- Backend should be on 8080 (proxy in vite.config.js).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Usage:
+- / — list of books.
+- /books/{isbn} — details.
+- /add — add a book.
+- /edit/{isbn} — edit.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
